@@ -1,0 +1,40 @@
+.taskItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+
+  p {
+    flex: 1;
+    margin: 0;
+    font-size: 15px;
+
+    &Done {
+      text-decoration: line-through;
+      opacity: .6;
+    }
+  }
+
+  input[type="checkbox"] {
+    cursor: pointer;
+  }
+
+  button {
+    border: none;
+    background: #e74c3c;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 13px;
+    cursor: pointer;
+
+    &:hover {
+      background: #c0392b;
+    }
+  }
+}
+.done{
+      text-decoration: line-through;
+
+}

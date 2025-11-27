@@ -1,0 +1,24 @@
+.taskList {
+  width: 360px;
+  margin: 0 auto;
+  padding: 16px;
+
+  input[type="text"] {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+
+    &:focus {
+      border-color: #999;
+      outline: none;
+    }
+  }
+
+  ul {
+    list-style: none;
+    margin: 16px 0 0;
+    padding: 0;
+  }
+}
